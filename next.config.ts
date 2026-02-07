@@ -2,7 +2,22 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  reactCompiler: true,
+  images: {
+    remotePatterns: [
+      {
+        hostname: 'localhost',
+        port: '3000',
+      },
+      {
+        hostname: 'lh3.googleusercontent.com',
+        protocol: 'https',
+      },
+      {
+        hostname: 'res.cloudinary.com',
+        protocol: 'https',
+      }
+    ]
+  }
 };
 
 export default nextConfig;
